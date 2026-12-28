@@ -1,0 +1,22 @@
+:root { font-family: 'Segoe UI', system-ui, sans-serif; color: #18233b; background: #eef3f9; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px; background: radial-gradient(ellipse at top left, #dce8ff, transparent 65%), #eef3f9; }
+.card { width: min(100%, 420px); padding: 38px; background: #fff; border: 1px solid #e1e7f0; border-radius: 22px; box-shadow: 0 20px 60px #273d6320; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 650; margin-bottom: 35px; }
+.brand-mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: #fff; background: #3155c7; font-size: 20px; font-weight: 750; }
+h1 { margin: 0; font-size: clamp(24px, 5vw, 32px); letter-spacing: -1px; overflow-wrap: anywhere; }
+.intro { color: #5d6a80; margin: 10px 0 28px; font-size: 15px; line-height: 1.5; }
+form { display: grid; gap: 9px; }
+label { font-size: 14px; font-weight: 600; }
+input { width: 100%; border: 1px solid #c9d4e3; border-radius: 9px; padding: 13px; font: inherit; margin-bottom: 11px; color: #18233b; background: #fafcff; }
+input:focus { outline: 3px solid #bdceff; border-color: #3155c7; }
+button { background: #3155c7; border: 0; color: white; width: 100%; padding: 14px; border-radius: 9px; margin-top: 5px; font: inherit; font-weight: 650; cursor: pointer; }
+button:hover { background: #2544ad; }
+button:focus-visible { outline: 3px solid #849bfb; outline-offset: 3px; }
+.error { border: 1px solid #f6b8b8; color: #9a2525; background: #fff2f2; padding: 12px; border-radius: 9px; font-size: 14px; line-height: 1.5; }
+.welcome { text-align: center; }
+.success-mark { margin: 0 auto 20px; display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; background: #e1f7ea; color: #147444; font-size: 32px; }
+.details { display: flex; justify-content: space-between; gap: 16px; background: #f4f7fc; border-radius: 10px; padding: 15px; margin-bottom: 20px; font-size: 14px; text-align: left; }
+.details span { color: #5d6a80; }
+.details strong { overflow-wrap: anywhere; min-width: 0; }
+@media (max-width: 450px) { .card { padding: 26px; } }

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome | Login Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="card welcome">
+        <div class="brand"><span class="brand-mark" aria-hidden="true">L</span> Login Portal</div>
+        <div class="success-mark" aria-hidden="true">&#10003;</div>
+        <h1>Welcome, {{ username }}!</h1>
+        <p class="intro">You have successfully signed in.</p>
+        <div class="details"><span>Username</span><strong>{{ username }}</strong></div>
+        <form method="post" action="{{ url_for('logout') }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <button type="submit">Log out</button>
+        </form>
+    </main>
+</body>
+</html>
